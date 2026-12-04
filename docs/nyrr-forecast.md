@@ -176,6 +176,28 @@ What it found and what changed:
   5th Ave Mile −6%, Brooklyn Half −5%, NYC Half −3%, Bronx 10M −2%, Queens 10K −1.4%, Team Champs +1%,
   SI Half +3%, Harlem 5K +3.4%, Ted Corbitt +4.3%. These only move predicted times, not odds.
 
+### Corbitt 15K backtest, Men B (`corbitt_backtest.ts`, Dec 4, 2026)
+The model rerun just before each past Corbitt, with no sign-up lists, vs the real team averages
+(5 scorers). "Miss" is actual minus predicted median; + means slower than predicted.
+
+| Year | 1st pred / actual | 2nd pred / actual | 3rd pred / actual |
+|---|---|---|---|
+| 2023 | 56:45 / 55:23 (−1:21) | 1:00:26 / 59:57 (−0:29) | 1:02:59 / 1:04:50 (+1:51) |
+| 2024 | 55:19 / 57:23 (+2:04) | 58:45 / 58:53 (+0:08) | 1:01:00 / 1:01:25 (+0:24) |
+| 2025 | 55:50 / 57:46 (+1:56) | 58:20 / 1:01:51 (+3:31) | 1:00:01 / 1:05:24 (+5:23) |
+| 2026 (same method) | 54:41 | 56:55 | 58:36 |
+
+- On average the predicted 1st was ~0:53 too fast, 2nd ~1:03 too fast, 3rd ~2:33 too fast.
+  Seven of the nine actuals landed inside the 10–90% range; 2025's 2nd and 3rd were slower than it.
+- 2025's big miss was turnout: Henwood's Hounds (in the promotion fight) didn't field a full team,
+  so slower teams took 2nd and 3rd.
+- Per team (26 team results): actual was 2.9% slower than predicted on average, typical miss 6.8%.
+  The large misses are back-of-division teams scraping together 5 runners (+10% to +18%); the
+  contending teams were within about ±5%.
+- Why 2026 looks faster: four teams (Rebeldes, Lone Wolf, Hellgate, MTC) are each predicted at
+  about 57:30–58:05, where past years had one strong team and a gap. With several close teams,
+  the 2nd-best average is likely to be fast.
+
 ### Runner-level findings (2023–2025 A+B rosters, ~18,000 runner-seasons)
 Chance a runner races it for the team, by club races run before the marathon:
 
@@ -372,4 +394,5 @@ container). Data goes to `.nyrr-research/` (gitignored; override with `NYRR_RESE
 | `turnout_rows.ts` → `partrows.json`, then `turnout_blend.py` | Runner vs team turnout blend test |
 | `fallback_projection.ts` | Short club races vs other NYRR races for projecting the Marathon/15K |
 | `season_backtest.ts` → then `season_backtest_report.py` | Whole-season replay: odds by races left, next-race time/turnout accuracy (`PARAMS`, `PAST=0`, `YEARS`, `FIGHT=0` to turn off the last-race shift) |
+| `corbitt_backtest.ts` | Predicted vs actual 1st/2nd/3rd team averages and per-team times at the Corbitt (`YEARS`, `DIV`) |
 | `ties.ts` | Past seasons' ties on final points and the place NYRR gave each team |
