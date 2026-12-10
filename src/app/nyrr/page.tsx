@@ -1,6 +1,7 @@
 // NYRR club points dashboard - live team standings, focused on Manhattan Track Club
 
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import {
   TEAM_CODE,
   displayDivisionName,
@@ -155,6 +156,15 @@ export default async function NyrrPage() {
             </table>
           </details>
         ))}
+      </section>
+
+      <section className={styles.section}>
+        <h2>Night at the Races</h2>
+        <p>
+          The indoor series at the Armory has its own club points, and its field events barely draw anyone. Entering
+          every one last season would have put MTC 3rd of about 60 clubs.{' '}
+          <Link href="/nyrr/night-at-the-races">See the field-event gap &rarr;</Link>
+        </p>
       </section>
 
       {forecast && <Method generatedAt={forecast.generatedAt} />}

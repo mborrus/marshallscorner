@@ -377,6 +377,23 @@ odds-over-time chart and a race picker (`src/app/nyrr/SeasonHistory.tsx`).
   sample is small. Worth revisiting with 2026 results.
 - The "needs" table only covers the next race.
 
+## Night at the Races field events (`/nyrr/night-at-the-races`)
+
+A separate indoor series at the Armory with its own club points, not part of the NYRR club standings above.
+`scripts/nyrr_research/nar_field_events.ts` pulls the per-event result files that armorytrack.live loads
+(`data.athletic.live/ind_res_list/_doc/<eventId>`, event ids hard-coded per meet) and writes
+`content/nyrr/night-at-the-races-2025-26.json`. Not in `prebuild`; rerun by hand.
+
+- Scoring from the official `pt` field: top 8 score 10-8-6-5-4-3-2-1 at each meet, Champs double. Points
+  count across all heats, except meet #5 where only the seeded mile heat scored. 60m scores the final.
+- Unattached athletes got points at meet #3 only. Spellings of the same club are merged (`ALIAS`).
+- An athlete can appear in a combined "Mixed" doc and a men's/women's doc, or a 60m prelim and final, so
+  each athlete's best points per meet and event is kept once.
+- 2025–26: MTC scored 0 (6 entries). One man and one woman in every field event, finishing right behind the
+  last scorer, would have been 153 points (159 if squeezing into 8th where 8 already scored): 3rd of 60,
+  behind Central Park TC (600) and Dashing Whippets (488). Women 112, men 41–47; 76 at Champs.
+- Assumes other clubs enter as they did. Club totals aren't checked against an official team table.
+
 ## Research scripts (`scripts/nyrr_research/`)
 
 Run from the repo root with `NYRR_CACHE_DIR=<dir>` (plus the proxy env vars in the cloud
@@ -396,3 +413,4 @@ container). Data goes to `.nyrr-research/` (gitignored; override with `NYRR_RESE
 | `season_backtest.ts` → then `season_backtest_report.py` | Whole-season replay: odds by races left, next-race time/turnout accuracy (`PARAMS`, `PAST=0`, `YEARS`, `FIGHT=0` to turn off the last-race shift) |
 | `corbitt_backtest.ts` | Predicted vs actual 1st/2nd/3rd team averages and per-team times at the Corbitt (`YEARS`, `DIV`) |
 | `ties.ts` | Past seasons' ties on final points and the place NYRR gave each team |
+| `nar_field_events.ts` | Night at the Races club totals and the field-event projection (no NYRR cache needed) |
