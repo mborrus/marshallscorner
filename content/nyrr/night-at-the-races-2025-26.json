@@ -1,0 +1,1121 @@
+{
+  "season": "2025–26",
+  "scoring": {
+    "regular": [
+      10,
+      8,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "champs": [
+      20,
+      16,
+      12,
+      10,
+      8,
+      6,
+      4,
+      2
+    ]
+  },
+  "clubsScoring": 59,
+  "actual": [
+    {
+      "team": "Central Park TC",
+      "points": 600
+    },
+    {
+      "team": "Dashing Whippets",
+      "points": 488
+    },
+    {
+      "team": "Garden State TC",
+      "points": 122
+    },
+    {
+      "team": "Albany Running Exchange",
+      "points": 106
+    },
+    {
+      "team": "Brooklyn TC",
+      "points": 104
+    },
+    {
+      "team": "North Brooklyn Runners",
+      "points": 101
+    },
+    {
+      "team": "Yeshiva Runs",
+      "points": 81
+    },
+    {
+      "team": "Next Level AC",
+      "points": 77
+    },
+    {
+      "team": "Midas Touch",
+      "points": 59
+    },
+    {
+      "team": "Shore AC",
+      "points": 54
+    },
+    {
+      "team": "Northwood A.C.",
+      "points": 50
+    },
+    {
+      "team": "BioKnights Athletics",
+      "points": 49
+    },
+    {
+      "team": "Circa '95 Athletics",
+      "points": 44
+    },
+    {
+      "team": "CCNY",
+      "points": 40
+    },
+    {
+      "team": "Lone Wolf TC",
+      "points": 34
+    },
+    {
+      "team": "NYC Sprint Collective",
+      "points": 33
+    },
+    {
+      "team": "NLAC",
+      "points": 32
+    },
+    {
+      "team": "Azdt",
+      "points": 32
+    },
+    {
+      "team": "Citius Sports Performance",
+      "points": 32
+    },
+    {
+      "team": "Professional RC",
+      "points": 32
+    },
+    {
+      "team": "Greater Philly TC",
+      "points": 31
+    },
+    {
+      "team": "MetaNY",
+      "points": 26
+    },
+    {
+      "team": "Elitefeats",
+      "points": 24
+    },
+    {
+      "team": "Golden Eagle Elite",
+      "points": 20
+    },
+    {
+      "team": "Cross River T&F",
+      "points": 20
+    },
+    {
+      "team": "Venezuela",
+      "points": 20
+    },
+    {
+      "team": "Atalanta NYC",
+      "points": 18
+    },
+    {
+      "team": "Battle Road TC",
+      "points": 16
+    },
+    {
+      "team": "Tortoise TC",
+      "points": 16
+    },
+    {
+      "team": "Front Runners NY",
+      "points": 16
+    },
+    {
+      "team": "212 Athletics",
+      "points": 13
+    },
+    {
+      "team": "NYU Run Club",
+      "points": 13
+    },
+    {
+      "team": "Empire Elite TC",
+      "points": 13
+    },
+    {
+      "team": "Upstate Elite TC",
+      "points": 11
+    },
+    {
+      "team": "Philadelphia Runner TC",
+      "points": 11
+    },
+    {
+      "team": "Greater Pascack TC",
+      "points": 10
+    },
+    {
+      "team": "M-City Speed",
+      "points": 10
+    },
+    {
+      "team": "Bandits TC",
+      "points": 10
+    },
+    {
+      "team": "Merrell Noden TC",
+      "points": 10
+    },
+    {
+      "team": "Urban Athletics",
+      "points": 9
+    },
+    {
+      "team": "NY Metro Elite",
+      "points": 8
+    },
+    {
+      "team": "Sydney Uni AC",
+      "points": 8
+    },
+    {
+      "team": "Bella N Motion",
+      "points": 8
+    },
+    {
+      "team": "Dojo of Pain",
+      "points": 7
+    },
+    {
+      "team": "N&N Track",
+      "points": 6
+    },
+    {
+      "team": "NJRA",
+      "points": 6
+    },
+    {
+      "team": "Netc",
+      "points": 6
+    },
+    {
+      "team": "New England Elite",
+      "points": 6
+    },
+    {
+      "team": "Mckirdy Trained",
+      "points": 6
+    },
+    {
+      "team": "Flit Track Club",
+      "points": 5
+    },
+    {
+      "team": "Binghamton University RC",
+      "points": 5
+    },
+    {
+      "team": "Villanova Club Track",
+      "points": 5
+    },
+    {
+      "team": "Big Apple Flash",
+      "points": 4
+    },
+    {
+      "team": "Leonia TC",
+      "points": 3
+    },
+    {
+      "team": "Westchester TC",
+      "points": 2
+    },
+    {
+      "team": "GR Project",
+      "points": 2
+    },
+    {
+      "team": "NY Harriers",
+      "points": 1
+    },
+    {
+      "team": "Erie",
+      "points": 1
+    },
+    {
+      "team": "B3c",
+      "points": 1
+    }
+  ],
+  "mtcActual": 0,
+  "projected": {
+    "last": [
+      {
+        "team": "Central Park TC",
+        "points": 600
+      },
+      {
+        "team": "Dashing Whippets",
+        "points": 488
+      },
+      {
+        "team": "Manhattan TC",
+        "points": 153
+      },
+      {
+        "team": "Garden State TC",
+        "points": 122
+      },
+      {
+        "team": "Albany Running Exchange",
+        "points": 106
+      },
+      {
+        "team": "Brooklyn TC",
+        "points": 104
+      },
+      {
+        "team": "North Brooklyn Runners",
+        "points": 101
+      },
+      {
+        "team": "Yeshiva Runs",
+        "points": 81
+      },
+      {
+        "team": "Next Level AC",
+        "points": 77
+      },
+      {
+        "team": "Midas Touch",
+        "points": 59
+      },
+      {
+        "team": "Shore AC",
+        "points": 54
+      },
+      {
+        "team": "Northwood A.C.",
+        "points": 50
+      },
+      {
+        "team": "BioKnights Athletics",
+        "points": 49
+      },
+      {
+        "team": "Circa '95 Athletics",
+        "points": 44
+      },
+      {
+        "team": "CCNY",
+        "points": 40
+      },
+      {
+        "team": "Lone Wolf TC",
+        "points": 34
+      },
+      {
+        "team": "NYC Sprint Collective",
+        "points": 33
+      },
+      {
+        "team": "NLAC",
+        "points": 32
+      },
+      {
+        "team": "Azdt",
+        "points": 32
+      },
+      {
+        "team": "Citius Sports Performance",
+        "points": 32
+      },
+      {
+        "team": "Professional RC",
+        "points": 32
+      },
+      {
+        "team": "Greater Philly TC",
+        "points": 31
+      },
+      {
+        "team": "MetaNY",
+        "points": 26
+      },
+      {
+        "team": "Elitefeats",
+        "points": 24
+      },
+      {
+        "team": "Golden Eagle Elite",
+        "points": 20
+      },
+      {
+        "team": "Cross River T&F",
+        "points": 20
+      },
+      {
+        "team": "Venezuela",
+        "points": 20
+      },
+      {
+        "team": "Atalanta NYC",
+        "points": 18
+      },
+      {
+        "team": "Battle Road TC",
+        "points": 16
+      },
+      {
+        "team": "Tortoise TC",
+        "points": 16
+      },
+      {
+        "team": "Front Runners NY",
+        "points": 16
+      },
+      {
+        "team": "212 Athletics",
+        "points": 13
+      },
+      {
+        "team": "NYU Run Club",
+        "points": 13
+      },
+      {
+        "team": "Empire Elite TC",
+        "points": 13
+      },
+      {
+        "team": "Upstate Elite TC",
+        "points": 11
+      },
+      {
+        "team": "Philadelphia Runner TC",
+        "points": 11
+      },
+      {
+        "team": "Greater Pascack TC",
+        "points": 10
+      },
+      {
+        "team": "M-City Speed",
+        "points": 10
+      },
+      {
+        "team": "Bandits TC",
+        "points": 10
+      },
+      {
+        "team": "Merrell Noden TC",
+        "points": 10
+      },
+      {
+        "team": "Urban Athletics",
+        "points": 9
+      },
+      {
+        "team": "NY Metro Elite",
+        "points": 8
+      },
+      {
+        "team": "Sydney Uni AC",
+        "points": 8
+      },
+      {
+        "team": "Bella N Motion",
+        "points": 8
+      },
+      {
+        "team": "Dojo of Pain",
+        "points": 7
+      },
+      {
+        "team": "N&N Track",
+        "points": 6
+      },
+      {
+        "team": "NJRA",
+        "points": 6
+      },
+      {
+        "team": "Netc",
+        "points": 6
+      },
+      {
+        "team": "New England Elite",
+        "points": 6
+      },
+      {
+        "team": "Mckirdy Trained",
+        "points": 6
+      },
+      {
+        "team": "Flit Track Club",
+        "points": 5
+      },
+      {
+        "team": "Binghamton University RC",
+        "points": 5
+      },
+      {
+        "team": "Villanova Club Track",
+        "points": 5
+      },
+      {
+        "team": "Big Apple Flash",
+        "points": 4
+      },
+      {
+        "team": "Leonia TC",
+        "points": 3
+      },
+      {
+        "team": "Westchester TC",
+        "points": 2
+      },
+      {
+        "team": "GR Project",
+        "points": 2
+      },
+      {
+        "team": "NY Harriers",
+        "points": 1
+      },
+      {
+        "team": "Erie",
+        "points": 1
+      },
+      {
+        "team": "B3c",
+        "points": 1
+      }
+    ],
+    "eighth": [
+      {
+        "team": "Central Park TC",
+        "points": 600
+      },
+      {
+        "team": "Dashing Whippets",
+        "points": 486
+      },
+      {
+        "team": "Manhattan TC",
+        "points": 159
+      },
+      {
+        "team": "Garden State TC",
+        "points": 122
+      },
+      {
+        "team": "Albany Running Exchange",
+        "points": 106
+      },
+      {
+        "team": "Brooklyn TC",
+        "points": 104
+      },
+      {
+        "team": "North Brooklyn Runners",
+        "points": 100
+      },
+      {
+        "team": "Yeshiva Runs",
+        "points": 81
+      },
+      {
+        "team": "Next Level AC",
+        "points": 77
+      },
+      {
+        "team": "Midas Touch",
+        "points": 59
+      },
+      {
+        "team": "Shore AC",
+        "points": 54
+      },
+      {
+        "team": "Northwood A.C.",
+        "points": 50
+      },
+      {
+        "team": "BioKnights Athletics",
+        "points": 48
+      },
+      {
+        "team": "Circa '95 Athletics",
+        "points": 44
+      },
+      {
+        "team": "CCNY",
+        "points": 40
+      },
+      {
+        "team": "NYC Sprint Collective",
+        "points": 33
+      },
+      {
+        "team": "Lone Wolf TC",
+        "points": 33
+      },
+      {
+        "team": "NLAC",
+        "points": 32
+      },
+      {
+        "team": "Azdt",
+        "points": 32
+      },
+      {
+        "team": "Citius Sports Performance",
+        "points": 32
+      },
+      {
+        "team": "Professional RC",
+        "points": 32
+      },
+      {
+        "team": "Greater Philly TC",
+        "points": 31
+      },
+      {
+        "team": "MetaNY",
+        "points": 26
+      },
+      {
+        "team": "Elitefeats",
+        "points": 24
+      },
+      {
+        "team": "Golden Eagle Elite",
+        "points": 20
+      },
+      {
+        "team": "Cross River T&F",
+        "points": 20
+      },
+      {
+        "team": "Venezuela",
+        "points": 20
+      },
+      {
+        "team": "Atalanta NYC",
+        "points": 18
+      },
+      {
+        "team": "Battle Road TC",
+        "points": 16
+      },
+      {
+        "team": "Tortoise TC",
+        "points": 16
+      },
+      {
+        "team": "Front Runners NY",
+        "points": 16
+      },
+      {
+        "team": "212 Athletics",
+        "points": 13
+      },
+      {
+        "team": "NYU Run Club",
+        "points": 13
+      },
+      {
+        "team": "Empire Elite TC",
+        "points": 13
+      },
+      {
+        "team": "Upstate Elite TC",
+        "points": 11
+      },
+      {
+        "team": "Philadelphia Runner TC",
+        "points": 11
+      },
+      {
+        "team": "Greater Pascack TC",
+        "points": 10
+      },
+      {
+        "team": "M-City Speed",
+        "points": 10
+      },
+      {
+        "team": "Bandits TC",
+        "points": 10
+      },
+      {
+        "team": "Merrell Noden TC",
+        "points": 10
+      },
+      {
+        "team": "Urban Athletics",
+        "points": 9
+      },
+      {
+        "team": "NY Metro Elite",
+        "points": 8
+      },
+      {
+        "team": "Sydney Uni AC",
+        "points": 8
+      },
+      {
+        "team": "Bella N Motion",
+        "points": 8
+      },
+      {
+        "team": "Dojo of Pain",
+        "points": 7
+      },
+      {
+        "team": "N&N Track",
+        "points": 6
+      },
+      {
+        "team": "NJRA",
+        "points": 6
+      },
+      {
+        "team": "Netc",
+        "points": 6
+      },
+      {
+        "team": "New England Elite",
+        "points": 6
+      },
+      {
+        "team": "Mckirdy Trained",
+        "points": 6
+      },
+      {
+        "team": "Flit Track Club",
+        "points": 5
+      },
+      {
+        "team": "Binghamton University RC",
+        "points": 5
+      },
+      {
+        "team": "Villanova Club Track",
+        "points": 5
+      },
+      {
+        "team": "Big Apple Flash",
+        "points": 4
+      },
+      {
+        "team": "Leonia TC",
+        "points": 3
+      },
+      {
+        "team": "Westchester TC",
+        "points": 2
+      },
+      {
+        "team": "GR Project",
+        "points": 2
+      },
+      {
+        "team": "NY Harriers",
+        "points": 1
+      },
+      {
+        "team": "Erie",
+        "points": 1
+      },
+      {
+        "team": "B3c",
+        "points": 1
+      }
+    ]
+  },
+  "mtcFieldPoints": {
+    "last": {
+      "men": 41,
+      "women": 112,
+      "total": 153
+    },
+    "eighth": {
+      "men": 47,
+      "women": 112,
+      "total": 159
+    }
+  },
+  "events": [
+    {
+      "meet": "#1",
+      "date": "2025-12-04",
+      "event": "High Jump",
+      "gender": "M",
+      "entrants": 2,
+      "scorers": 0,
+      "shortestScoringMark": null,
+      "place": 1,
+      "points": 10,
+      "pointsIfEighth": 10,
+      "bumped": null
+    },
+    {
+      "meet": "#1",
+      "date": "2025-12-04",
+      "event": "High Jump",
+      "gender": "W",
+      "entrants": 1,
+      "scorers": 0,
+      "shortestScoringMark": null,
+      "place": 1,
+      "points": 10,
+      "pointsIfEighth": 10,
+      "bumped": null
+    },
+    {
+      "meet": "#1",
+      "date": "2025-12-04",
+      "event": "Long Jump",
+      "gender": "M",
+      "entrants": 8,
+      "scorers": 6,
+      "shortestScoringMark": 4.29,
+      "place": 7,
+      "points": 2,
+      "pointsIfEighth": 2,
+      "bumped": null
+    },
+    {
+      "meet": "#1",
+      "date": "2025-12-04",
+      "event": "Long Jump",
+      "gender": "W",
+      "entrants": 3,
+      "scorers": 1,
+      "shortestScoringMark": 4.61,
+      "place": 2,
+      "points": 8,
+      "pointsIfEighth": 8,
+      "bumped": null
+    },
+    {
+      "meet": "#2",
+      "date": "2025-12-18",
+      "event": "Shot Put",
+      "gender": "M",
+      "entrants": 10,
+      "scorers": 8,
+      "shortestScoringMark": 4.74,
+      "place": null,
+      "points": 0,
+      "pointsIfEighth": 1,
+      "bumped": {
+        "team": "Dashing Whippets",
+        "points": 1
+      }
+    },
+    {
+      "meet": "#2",
+      "date": "2025-12-18",
+      "event": "Shot Put",
+      "gender": "W",
+      "entrants": 4,
+      "scorers": 2,
+      "shortestScoringMark": 5.02,
+      "place": 3,
+      "points": 6,
+      "pointsIfEighth": 6,
+      "bumped": null
+    },
+    {
+      "meet": "#3",
+      "date": "2025-12-30",
+      "event": "Long Jump",
+      "gender": "M",
+      "entrants": 12,
+      "scorers": 8,
+      "shortestScoringMark": 5.88,
+      "place": null,
+      "points": 0,
+      "pointsIfEighth": 1,
+      "bumped": {
+        "team": "Unattached",
+        "points": 1
+      }
+    },
+    {
+      "meet": "#3",
+      "date": "2025-12-30",
+      "event": "Long Jump",
+      "gender": "W",
+      "entrants": 0,
+      "scorers": 0,
+      "shortestScoringMark": null,
+      "place": 1,
+      "points": 10,
+      "pointsIfEighth": 10,
+      "bumped": null
+    },
+    {
+      "meet": "#3",
+      "date": "2025-12-30",
+      "event": "Shot Put",
+      "gender": "M",
+      "entrants": 12,
+      "scorers": 8,
+      "shortestScoringMark": 11.11,
+      "place": null,
+      "points": 0,
+      "pointsIfEighth": 1,
+      "bumped": {
+        "team": "BioKnights Athletics",
+        "points": 1
+      }
+    },
+    {
+      "meet": "#3",
+      "date": "2025-12-30",
+      "event": "Shot Put",
+      "gender": "W",
+      "entrants": 4,
+      "scorers": 4,
+      "shortestScoringMark": 5.71,
+      "place": 5,
+      "points": 4,
+      "pointsIfEighth": 4,
+      "bumped": null
+    },
+    {
+      "meet": "#3",
+      "date": "2025-12-30",
+      "event": "Weight Throw",
+      "gender": "M",
+      "entrants": 8,
+      "scorers": 8,
+      "shortestScoringMark": 6.36,
+      "place": null,
+      "points": 0,
+      "pointsIfEighth": 1,
+      "bumped": {
+        "team": "Lone Wolf TC",
+        "points": 1
+      }
+    },
+    {
+      "meet": "#3",
+      "date": "2025-12-30",
+      "event": "Weight Throw",
+      "gender": "W",
+      "entrants": 4,
+      "scorers": 2,
+      "shortestScoringMark": 3.83,
+      "place": 3,
+      "points": 6,
+      "pointsIfEighth": 6,
+      "bumped": null
+    },
+    {
+      "meet": "#4",
+      "date": "2026-01-08",
+      "event": "Shot Put",
+      "gender": "M",
+      "entrants": 9,
+      "scorers": 8,
+      "shortestScoringMark": 5.48,
+      "place": null,
+      "points": 0,
+      "pointsIfEighth": 1,
+      "bumped": {
+        "team": "North Brooklyn Runners",
+        "points": 1
+      }
+    },
+    {
+      "meet": "#4",
+      "date": "2026-01-08",
+      "event": "Shot Put",
+      "gender": "W",
+      "entrants": 6,
+      "scorers": 3,
+      "shortestScoringMark": 5.77,
+      "place": 4,
+      "points": 5,
+      "pointsIfEighth": 5,
+      "bumped": null
+    },
+    {
+      "meet": "#4",
+      "date": "2026-01-08",
+      "event": "Weight Throw",
+      "gender": "M",
+      "entrants": 4,
+      "scorers": 3,
+      "shortestScoringMark": 4.27,
+      "place": 4,
+      "points": 5,
+      "pointsIfEighth": 5,
+      "bumped": null
+    },
+    {
+      "meet": "#4",
+      "date": "2026-01-08",
+      "event": "Weight Throw",
+      "gender": "W",
+      "entrants": 4,
+      "scorers": 2,
+      "shortestScoringMark": 5.26,
+      "place": 3,
+      "points": 6,
+      "pointsIfEighth": 6,
+      "bumped": null
+    },
+    {
+      "meet": "#5",
+      "date": "2026-02-12",
+      "event": "Long Jump",
+      "gender": "M",
+      "entrants": 11,
+      "scorers": 8,
+      "shortestScoringMark": 5.17,
+      "place": null,
+      "points": 0,
+      "pointsIfEighth": 1,
+      "bumped": {
+        "team": "Dashing Whippets",
+        "points": 1
+      }
+    },
+    {
+      "meet": "#5",
+      "date": "2026-02-12",
+      "event": "Long Jump",
+      "gender": "W",
+      "entrants": 3,
+      "scorers": 3,
+      "shortestScoringMark": 3.72,
+      "place": 4,
+      "points": 5,
+      "pointsIfEighth": 5,
+      "bumped": null
+    },
+    {
+      "meet": "Champs",
+      "date": "2026-03-20",
+      "event": "High Jump",
+      "gender": "M",
+      "entrants": 6,
+      "scorers": 6,
+      "shortestScoringMark": 1.1,
+      "place": 7,
+      "points": 4,
+      "pointsIfEighth": 4,
+      "bumped": null
+    },
+    {
+      "meet": "Champs",
+      "date": "2026-03-20",
+      "event": "High Jump",
+      "gender": "W",
+      "entrants": 2,
+      "scorers": 1,
+      "shortestScoringMark": 1.15,
+      "place": 2,
+      "points": 16,
+      "pointsIfEighth": 16,
+      "bumped": null
+    },
+    {
+      "meet": "Champs",
+      "date": "2026-03-20",
+      "event": "Long Jump",
+      "gender": "M",
+      "entrants": 9,
+      "scorers": 6,
+      "shortestScoringMark": 2.8,
+      "place": 7,
+      "points": 4,
+      "pointsIfEighth": 4,
+      "bumped": null
+    },
+    {
+      "meet": "Champs",
+      "date": "2026-03-20",
+      "event": "Long Jump",
+      "gender": "W",
+      "entrants": 2,
+      "scorers": 1,
+      "shortestScoringMark": 3.46,
+      "place": 2,
+      "points": 16,
+      "pointsIfEighth": 16,
+      "bumped": null
+    },
+    {
+      "meet": "Champs",
+      "date": "2026-03-20",
+      "event": "Shot Put",
+      "gender": "M",
+      "entrants": 8,
+      "scorers": 5,
+      "shortestScoringMark": 4.4,
+      "place": 6,
+      "points": 6,
+      "pointsIfEighth": 6,
+      "bumped": null
+    },
+    {
+      "meet": "Champs",
+      "date": "2026-03-20",
+      "event": "Shot Put",
+      "gender": "W",
+      "entrants": 5,
+      "scorers": 4,
+      "shortestScoringMark": 5.84,
+      "place": 5,
+      "points": 8,
+      "pointsIfEighth": 8,
+      "bumped": null
+    },
+    {
+      "meet": "Champs",
+      "date": "2026-03-20",
+      "event": "Weight Throw",
+      "gender": "M",
+      "entrants": 6,
+      "scorers": 3,
+      "shortestScoringMark": 2.87,
+      "place": 4,
+      "points": 10,
+      "pointsIfEighth": 10,
+      "bumped": null
+    },
+    {
+      "meet": "Champs",
+      "date": "2026-03-20",
+      "event": "Weight Throw",
+      "gender": "W",
+      "entrants": 3,
+      "scorers": 2,
+      "shortestScoringMark": 5.63,
+      "place": 3,
+      "points": 12,
+      "pointsIfEighth": 12,
+      "bumped": null
+    }
+  ]
+}
