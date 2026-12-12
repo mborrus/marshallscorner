@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:24:05.019Z",
+  "generatedAt": "2026-12-12T07:48:47.868Z",
   "year": 2026,
   "sims": 50000,
   "divisions": [
@@ -73,7 +73,7 @@
           "races": {},
           "teamName": "Rebeldes Running Club.",
           "place": 1,
-          "points": 154,
+          "points": 148,
           "counted": 148
         },
         {
@@ -138,7 +138,7 @@
           "races": {},
           "teamName": "Lone Wolf Track Club",
           "place": 2,
-          "points": 124,
+          "points": 119,
           "counted": 119
         },
         {
@@ -203,7 +203,7 @@
           "races": {},
           "teamName": "Hellgate RR",
           "place": 3,
-          "points": 119,
+          "points": 116,
           "counted": 116
         },
         {
@@ -333,7 +333,7 @@
           "races": {},
           "teamName": "Striders Track USA",
           "place": 5,
-          "points": 76,
+          "points": 75,
           "counted": 75
         },
         {
@@ -398,7 +398,7 @@
           "races": {},
           "teamName": "Team For Kids",
           "place": 6,
-          "points": 65,
+          "points": 63,
           "counted": 63
         },
         {
@@ -593,7 +593,7 @@
           "races": {},
           "teamName": "New York Flyers",
           "place": 9,
-          "points": 37,
+          "points": 36,
           "counted": 36
         },
         {
@@ -853,7 +853,7 @@
           "races": {},
           "teamName": "Van Cortlandt TC",
           "place": 13,
-          "points": 18,
+          "points": 17,
           "counted": 17
         },
         {
@@ -1429,7 +1429,7 @@
               "points": 15,
               "total": 15,
               "standing": 1,
-              "pTop2": 0.8637333333333332,
+              "pTop2": 0.8637833333333332,
               "pFirst": 0.4159333333333333
             },
             {
@@ -1439,7 +1439,7 @@
               "points": 12,
               "total": 12,
               "standing": 2,
-              "pTop2": 0.8904666666666666,
+              "pTop2": 0.8905166666666666,
               "pFirst": 0.5435333333333334
             },
             {
@@ -1476,10 +1476,10 @@
               "teamCode": "TFK",
               "racePlace": 9,
               "avgSeconds": 1316.8000000000002,
-              "points": 2,
-              "total": 2,
-              "standing": 9,
-              "pTop2": 0.00175,
+              "points": 0,
+              "total": 0,
+              "standing": 10,
+              "pTop2": 0.00165,
               "pFirst": 0.0002
             },
             {
@@ -1488,7 +1488,7 @@
               "avgSeconds": null,
               "points": 0,
               "total": 0,
-              "standing": 12,
+              "standing": 10,
               "pTop2": 0.07876666666666668,
               "pFirst": 0.01535
             },
@@ -1498,7 +1498,7 @@
               "avgSeconds": null,
               "points": 0,
               "total": 0,
-              "standing": 12,
+              "standing": 10,
               "pTop2": 0.00315,
               "pFirst": 0.0007
             },
@@ -1528,7 +1528,7 @@
               "avgSeconds": 1403.7999999999997,
               "points": 1,
               "total": 1,
-              "standing": 10,
+              "standing": 9,
               "pTop2": 0.0004,
               "pFirst": 0
             },
@@ -1546,8 +1546,8 @@
               "teamCode": "VCTC",
               "racePlace": 10,
               "avgSeconds": 1382.1999999999996,
-              "points": 1,
-              "total": 1,
+              "points": 0,
+              "total": 0,
               "standing": 10,
               "pTop2": 0,
               "pFirst": 0
@@ -1558,7 +1558,7 @@
               "avgSeconds": null,
               "points": 0,
               "total": 0,
-              "standing": 12,
+              "standing": 10,
               "pTop2": 0,
               "pFirst": 0
             }
@@ -1627,8 +1627,8 @@
               "points": 10,
               "total": 25,
               "standing": 1,
-              "pTop2": 0.8861666666666667,
-              "pFirst": 0.4420666666666666
+              "pTop2": 0.8862666666666666,
+              "pFirst": 0.4421666666666666
             },
             {
               "teamCode": "LWTC",
@@ -1637,8 +1637,8 @@
               "points": 12,
               "total": 24,
               "standing": 3,
-              "pTop2": 0.8915166666666666,
-              "pFirst": 0.51185
+              "pTop2": 0.8916666666666666,
+              "pFirst": 0.5119
             },
             {
               "teamCode": "HRR",
@@ -1647,7 +1647,7 @@
               "points": 4,
               "total": 9,
               "standing": 4,
-              "pTop2": 0.035550000000000005,
+              "pTop2": 0.03560000000000001,
               "pFirst": 0.007333333333333333
             },
             {
@@ -1657,17 +1657,17 @@
               "points": 15,
               "total": 25,
               "standing": 1,
-              "pTop2": 0.11688333333333333,
+              "pTop2": 0.11698333333333333,
               "pFirst": 0.02666666666666666
             },
             {
               "teamCode": "STR",
               "racePlace": 11,
               "avgSeconds": 5113.799999999999,
-              "points": 1,
-              "total": 9,
-              "standing": 4,
-              "pTop2": 0.0061,
+              "points": 0,
+              "total": 8,
+              "standing": 6,
+              "pTop2": 0.006,
               "pFirst": 0.0007
             },
             {
@@ -1675,10 +1675,10 @@
               "racePlace": 6,
               "avgSeconds": 4778.4,
               "points": 5,
-              "total": 7,
-              "standing": 8,
-              "pTop2": 0.00395,
-              "pFirst": 0.0004
+              "total": 5,
+              "standing": 9,
+              "pTop2": 0.00365,
+              "pFirst": 0.00025
             },
             {
               "teamCode": "HHRT",
@@ -1686,7 +1686,7 @@
               "avgSeconds": 4680.200000000002,
               "points": 8,
               "total": 8,
-              "standing": 7,
+              "standing": 6,
               "pTop2": 0.05163333333333332,
               "pFirst": 0.010083333333333335
             },
@@ -1704,8 +1704,8 @@
               "teamCode": "NYF",
               "racePlace": 13,
               "avgSeconds": 5378.2000000000035,
-              "points": 1,
-              "total": 5,
+              "points": 0,
+              "total": 4,
               "standing": 10,
               "pTop2": 0,
               "pFirst": 0
@@ -1716,7 +1716,7 @@
               "avgSeconds": 4996.000000000001,
               "points": 1,
               "total": 4,
-              "standing": 11,
+              "standing": 10,
               "pTop2": 0.0004,
               "pFirst": 0
             },
@@ -1745,8 +1745,8 @@
               "racePlace": 14,
               "avgSeconds": 5556.200000000003,
               "points": 1,
-              "total": 2,
-              "standing": 12,
+              "total": 1,
+              "standing": 13,
               "pTop2": 0,
               "pFirst": 0
             },
@@ -1756,7 +1756,7 @@
               "avgSeconds": 5211.600000000005,
               "points": 1,
               "total": 1,
-              "standing": 14,
+              "standing": 13,
               "pTop2": 0,
               "pFirst": 0
             }
@@ -1855,7 +1855,7 @@
               "points": 12,
               "total": 37,
               "standing": 2,
-              "pTop2": 0.9349833333333332,
+              "pTop2": 0.9350833333333333,
               "pFirst": 0.4219
             },
             {
@@ -1865,7 +1865,7 @@
               "points": 15,
               "total": 39,
               "standing": 1,
-              "pTop2": 0.9423,
+              "pTop2": 0.94235,
               "pFirst": 0.55895
             },
             {
@@ -1893,9 +1893,9 @@
               "racePlace": 5,
               "avgSeconds": 1500.8000000000002,
               "points": 6,
-              "total": 15,
+              "total": 14,
               "standing": 5,
-              "pTop2": 0.0038,
+              "pTop2": 0.0037,
               "pFirst": 0.0003
             },
             {
@@ -1903,9 +1903,9 @@
               "racePlace": 6,
               "avgSeconds": 1507.3999999999996,
               "points": 5,
-              "total": 12,
+              "total": 10,
               "standing": 6,
-              "pTop2": 0.0022,
+              "pTop2": 0.0021,
               "pFirst": 0.0001
             },
             {
@@ -1914,8 +1914,8 @@
               "avgSeconds": null,
               "points": 0,
               "total": 8,
-              "standing": 9,
-              "pTop2": 0.0108,
+              "standing": 8,
+              "pTop2": 0.01085,
               "pFirst": 0.00095
             },
             {
@@ -1933,7 +1933,7 @@
               "racePlace": 7,
               "avgSeconds": 1558.4,
               "points": 4,
-              "total": 9,
+              "total": 8,
               "standing": 8,
               "pTop2": 0,
               "pFirst": 0
@@ -1964,7 +1964,7 @@
               "avgSeconds": 1825.4000000000003,
               "points": 1,
               "total": 10,
-              "standing": 7,
+              "standing": 6,
               "pTop2": 0,
               "pFirst": 0
             },
@@ -1973,7 +1973,7 @@
               "racePlace": 9,
               "avgSeconds": 1818.6000000000004,
               "points": 2,
-              "total": 4,
+              "total": 3,
               "standing": 12,
               "pTop2": 0,
               "pFirst": 0
@@ -2058,8 +2058,8 @@
               "points": 12,
               "total": 49,
               "standing": 1,
-              "pTop2": 0.9143666666666667,
-              "pFirst": 0.5376333333333333
+              "pTop2": 0.9145166666666666,
+              "pFirst": 0.5377333333333333
             },
             {
               "teamCode": "LWTC",
@@ -2068,18 +2068,18 @@
               "points": 10,
               "total": 49,
               "standing": 1,
-              "pTop2": 0.8682,
+              "pTop2": 0.86855,
               "pFirst": 0.40513333333333335
             },
             {
               "teamCode": "HRR",
               "racePlace": 8,
               "avgSeconds": 5069.800000000004,
-              "points": 3,
-              "total": 22,
+              "points": 0,
+              "total": 19,
               "standing": 5,
-              "pTop2": 0.007983333333333334,
-              "pFirst": 0.0006
+              "pTop2": 0.00765,
+              "pFirst": 0.0005
             },
             {
               "teamCode": "ManTC",
@@ -2088,7 +2088,7 @@
               "points": 15,
               "total": 48,
               "standing": 3,
-              "pTop2": 0.2005,
+              "pTop2": 0.2006,
               "pFirst": 0.056383333333333334
             },
             {
@@ -2096,9 +2096,9 @@
               "racePlace": 4,
               "avgSeconds": 4841.6,
               "points": 8,
-              "total": 23,
+              "total": 22,
               "standing": 4,
-              "pTop2": 0.0045,
+              "pTop2": 0.0044,
               "pFirst": 0.00005
             },
             {
@@ -2106,9 +2106,9 @@
               "racePlace": 5,
               "avgSeconds": 4887.399999999999,
               "points": 6,
-              "total": 18,
+              "total": 16,
               "standing": 6,
-              "pTop2": 0.003,
+              "pTop2": 0.002833333333333333,
               "pFirst": 0.0002
             },
             {
@@ -2136,7 +2136,7 @@
               "racePlace": 11,
               "avgSeconds": 5112.799999999999,
               "points": 1,
-              "total": 10,
+              "total": 9,
               "standing": 10,
               "pTop2": 0,
               "pFirst": 0
@@ -2176,7 +2176,7 @@
               "racePlace": 9,
               "avgSeconds": 5083.599999999999,
               "points": 2,
-              "total": 6,
+              "total": 5,
               "standing": 12,
               "pTop2": 0,
               "pFirst": 0
@@ -2296,8 +2296,8 @@
               "points": 15,
               "total": 64,
               "standing": 1,
-              "pTop2": 0.9733333333333334,
-              "pFirst": 0.7937666666666666
+              "pTop2": 0.9735833333333334,
+              "pFirst": 0.7938166666666666
             },
             {
               "teamCode": "LWTC",
@@ -2306,18 +2306,18 @@
               "points": 8,
               "total": 57,
               "standing": 2,
-              "pTop2": 0.8175666666666667,
-              "pFirst": 0.17866666666666664
+              "pTop2": 0.8189,
+              "pFirst": 0.17871666666666666
             },
             {
               "teamCode": "HRR",
               "racePlace": 2,
               "avgSeconds": 2175.6,
               "points": 12,
-              "total": 34,
+              "total": 31,
               "standing": 4,
-              "pTop2": 0.03751666666666666,
-              "pFirst": 0.0025833333333333333
+              "pTop2": 0.03560000000000001,
+              "pFirst": 0.002483333333333333
             },
             {
               "teamCode": "ManTC",
@@ -2326,7 +2326,7 @@
               "points": 1,
               "total": 49,
               "standing": 3,
-              "pTop2": 0.16109999999999997,
+              "pTop2": 0.16153333333333333,
               "pFirst": 0.024633333333333333
             },
             {
@@ -2334,9 +2334,9 @@
               "racePlace": 6,
               "avgSeconds": 2453.199999999999,
               "points": 5,
-              "total": 28,
+              "total": 27,
               "standing": 5,
-              "pTop2": 0.0012333333333333335,
+              "pTop2": 0.0012833333333333334,
               "pFirst": 0
             },
             {
@@ -2344,9 +2344,9 @@
               "racePlace": 5,
               "avgSeconds": 2312.7999999999993,
               "points": 6,
-              "total": 24,
+              "total": 22,
               "standing": 6,
-              "pTop2": 0.00585,
+              "pTop2": 0.0057,
               "pFirst": 0.0002
             },
             {
@@ -2355,7 +2355,7 @@
               "avgSeconds": 2254.3999999999996,
               "points": 10,
               "total": 22,
-              "standing": 7,
+              "standing": 6,
               "pTop2": 0.0034,
               "pFirst": 0.00015
             },
@@ -2374,8 +2374,8 @@
               "racePlace": 7,
               "avgSeconds": 2458.2000000000003,
               "points": 4,
-              "total": 14,
-              "standing": 8,
+              "total": 13,
+              "standing": 9,
               "pTop2": 0,
               "pFirst": 0
             },
@@ -2414,7 +2414,7 @@
               "racePlace": 11,
               "avgSeconds": 2817.400000000001,
               "points": 1,
-              "total": 7,
+              "total": 6,
               "standing": 12,
               "pTop2": 0,
               "pFirst": 0
@@ -2488,7 +2488,7 @@
               "points": 6,
               "total": 63,
               "standing": 3,
-              "pTop2": 0.12173333333333333,
+              "pTop2": 0.12198333333333333,
               "pFirst": 0.00285
             },
             {
@@ -2496,9 +2496,9 @@
               "racePlace": 5,
               "avgSeconds": 1835.4,
               "points": 16,
-              "total": 50,
+              "total": 47,
               "standing": 4,
-              "pTop2": 0.029683333333333332,
+              "pTop2": 0.02818333333333333,
               "pFirst": 0.00005
             },
             {
@@ -2508,7 +2508,7 @@
               "points": 30,
               "total": 79,
               "standing": 2,
-              "pTop2": 0.8471333333333332,
+              "pTop2": 0.8483833333333333,
               "pFirst": 0.13185
             },
             {
@@ -2516,7 +2516,7 @@
               "racePlace": 6,
               "avgSeconds": 1978.9999999999993,
               "points": 10,
-              "total": 38,
+              "total": 37,
               "standing": 6,
               "pTop2": 0,
               "pFirst": 0
@@ -2526,7 +2526,7 @@
               "racePlace": 13,
               "avgSeconds": 2428.000000000001,
               "points": 2,
-              "total": 26,
+              "total": 24,
               "standing": 7,
               "pTop2": 0,
               "pFirst": 0
@@ -2556,7 +2556,7 @@
               "racePlace": 7,
               "avgSeconds": 1996.8999999999996,
               "points": 8,
-              "total": 22,
+              "total": 21,
               "standing": 8,
               "pTop2": 0,
               "pFirst": 0
@@ -2596,7 +2596,7 @@
               "racePlace": 12,
               "avgSeconds": 2382.8999999999996,
               "points": 2,
-              "total": 9,
+              "total": 8,
               "standing": 13,
               "pTop2": 0,
               "pFirst": 0
@@ -2736,7 +2736,7 @@
               "points": 10,
               "total": 73,
               "standing": 3,
-              "pTop2": 0.29425000000000007,
+              "pTop2": 0.29673333333333335,
               "pFirst": 0.00375
             },
             {
@@ -2744,9 +2744,9 @@
               "racePlace": 1,
               "avgSeconds": 1073.3999999999999,
               "points": 15,
-              "total": 65,
+              "total": 62,
               "standing": 4,
-              "pTop2": 0.1384,
+              "pTop2": 0.13168333333333332,
               "pFirst": 0.0011
             },
             {
@@ -2756,7 +2756,7 @@
               "points": 4,
               "total": 83,
               "standing": 2,
-              "pTop2": 0.5685,
+              "pTop2": 0.5727333333333333,
               "pFirst": 0.0276
             },
             {
@@ -2764,7 +2764,7 @@
               "racePlace": 4,
               "avgSeconds": 1194.0000000000002,
               "points": 8,
-              "total": 46,
+              "total": 45,
               "standing": 5,
               "pTop2": 0,
               "pFirst": 0
@@ -2774,7 +2774,7 @@
               "racePlace": 5,
               "avgSeconds": 1202.8,
               "points": 6,
-              "total": 32,
+              "total": 30,
               "standing": 7,
               "pTop2": 0,
               "pFirst": 0
@@ -2804,7 +2804,7 @@
               "racePlace": 6,
               "avgSeconds": 1256.4000000000005,
               "points": 5,
-              "total": 27,
+              "total": 26,
               "standing": 8,
               "pTop2": 0,
               "pFirst": 0
@@ -2844,7 +2844,7 @@
               "racePlace": 8,
               "avgSeconds": 1949.4000000000008,
               "points": 3,
-              "total": 12,
+              "total": 11,
               "standing": 13,
               "pTop2": 0,
               "pFirst": 0
@@ -2921,10 +2921,10 @@
               "teamCode": "LWTC",
               "racePlace": 6,
               "avgSeconds": 335.40000000000003,
-              "points": 5,
-              "total": 78,
+              "points": 0,
+              "total": 73,
               "standing": 4,
-              "pTop2": 0.20443333333333327,
+              "pTop2": 0.1882833333333333,
               "pFirst": 0.0003
             },
             {
@@ -2932,9 +2932,9 @@
               "racePlace": 1,
               "avgSeconds": 296.39999999999986,
               "points": 15,
-              "total": 80,
+              "total": 77,
               "standing": 3,
-              "pTop2": 0.4506833333333334,
+              "pTop2": 0.4484833333333333,
               "pFirst": 0.0045
             },
             {
@@ -2944,7 +2944,7 @@
               "points": 0,
               "total": 83,
               "standing": 2,
-              "pTop2": 0.3452333333333334,
+              "pTop2": 0.3634833333333334,
               "pFirst": 0.0082
             },
             {
@@ -2952,9 +2952,9 @@
               "racePlace": 3,
               "avgSeconds": 316.2000000000001,
               "points": 10,
-              "total": 56,
+              "total": 55,
               "standing": 5,
-              "pTop2": 0.0001,
+              "pTop2": 0.0002,
               "pFirst": 0
             },
             {
@@ -2962,7 +2962,7 @@
               "racePlace": 2,
               "avgSeconds": 314.79999999999995,
               "points": 12,
-              "total": 44,
+              "total": 42,
               "standing": 6,
               "pTop2": 0,
               "pFirst": 0
@@ -2973,7 +2973,7 @@
               "avgSeconds": null,
               "points": 0,
               "total": 42,
-              "standing": 7,
+              "standing": 6,
               "pTop2": 0,
               "pFirst": 0
             },
@@ -2992,7 +2992,7 @@
               "racePlace": 8,
               "avgSeconds": 345.39999999999986,
               "points": 3,
-              "total": 30,
+              "total": 29,
               "standing": 8,
               "pTop2": 0,
               "pFirst": 0
@@ -3032,8 +3032,8 @@
               "racePlace": null,
               "avgSeconds": null,
               "points": 2,
-              "total": 14,
-              "standing": 12,
+              "total": 13,
+              "standing": 13,
               "pTop2": 0,
               "pFirst": 0
             },
@@ -3099,9 +3099,9 @@
               "racePlace": 2,
               "avgSeconds": 3503.7999999999993,
               "points": 12,
-              "total": 90,
-              "standing": 2,
-              "pTop2": 0.37065,
+              "total": 85,
+              "standing": 4,
+              "pTop2": 0.34278333333333333,
               "pFirst": 0.0001
             },
             {
@@ -3109,9 +3109,9 @@
               "racePlace": 3,
               "avgSeconds": 3562.3999999999996,
               "points": 10,
-              "total": 90,
-              "standing": 2,
-              "pTop2": 0.4743,
+              "total": 87,
+              "standing": 3,
+              "pTop2": 0.4859,
               "pFirst": 0.00025
             },
             {
@@ -3120,8 +3120,8 @@
               "avgSeconds": 3847.2,
               "points": 6,
               "total": 89,
-              "standing": 4,
-              "pTop2": 0.15505,
+              "standing": 2,
+              "pTop2": 0.17113333333333333,
               "pFirst": 0
             },
             {
@@ -3129,9 +3129,9 @@
               "racePlace": 4,
               "avgSeconds": 3733,
               "points": 8,
-              "total": 64,
+              "total": 63,
               "standing": 5,
-              "pTop2": 0,
+              "pTop2": 0.00018333333333333334,
               "pFirst": 0
             },
             {
@@ -3139,7 +3139,7 @@
               "racePlace": 7,
               "avgSeconds": 3917.399999999998,
               "points": 4,
-              "total": 48,
+              "total": 46,
               "standing": 6,
               "pTop2": 0,
               "pFirst": 0
@@ -3169,7 +3169,7 @@
               "racePlace": 10,
               "avgSeconds": 3988.3999999999974,
               "points": 1,
-              "total": 31,
+              "total": 30,
               "standing": 8,
               "pTop2": 0,
               "pFirst": 0
@@ -3200,7 +3200,7 @@
               "avgSeconds": null,
               "points": 0,
               "total": 14,
-              "standing": 13,
+              "standing": 12,
               "pTop2": 0,
               "pFirst": 0
             },
@@ -3209,7 +3209,7 @@
               "racePlace": null,
               "avgSeconds": null,
               "points": 1,
-              "total": 15,
+              "total": 14,
               "standing": 12,
               "pTop2": 0,
               "pFirst": 0
@@ -3287,9 +3287,9 @@
               "racePlace": 2,
               "avgSeconds": 4707.199999999999,
               "points": 12,
-              "total": 102,
+              "total": 97,
               "standing": 3,
-              "pTop2": 0.2664,
+              "pTop2": 0.25755000000000006,
               "pFirst": 0
             },
             {
@@ -3297,9 +3297,9 @@
               "racePlace": 1,
               "avgSeconds": 4704.799999999998,
               "points": 15,
-              "total": 105,
+              "total": 102,
               "standing": 2,
-              "pTop2": 0.6298,
+              "pTop2": 0.62735,
               "pFirst": 0
             },
             {
@@ -3308,8 +3308,8 @@
               "avgSeconds": 4829.199999999998,
               "points": 8,
               "total": 97,
-              "standing": 4,
-              "pTop2": 0.1038,
+              "standing": 3,
+              "pTop2": 0.1151,
               "pFirst": 0
             },
             {
@@ -3317,7 +3317,7 @@
               "racePlace": 6,
               "avgSeconds": 4976.599999999997,
               "points": 5,
-              "total": 69,
+              "total": 68,
               "standing": 5,
               "pTop2": 0,
               "pFirst": 0
@@ -3327,7 +3327,7 @@
               "racePlace": 7,
               "avgSeconds": 5067.5999999999985,
               "points": 4,
-              "total": 52,
+              "total": 50,
               "standing": 6,
               "pTop2": 0,
               "pFirst": 0
@@ -3357,7 +3357,7 @@
               "racePlace": 9,
               "avgSeconds": 5336.399999999997,
               "points": 2,
-              "total": 33,
+              "total": 32,
               "standing": 8,
               "pTop2": 0,
               "pFirst": 0
@@ -3388,7 +3388,7 @@
               "avgSeconds": 5592.599999999998,
               "points": 1,
               "total": 15,
-              "standing": 13,
+              "standing": 12,
               "pTop2": 0,
               "pFirst": 0
             },
@@ -3397,7 +3397,7 @@
               "racePlace": 12,
               "avgSeconds": 6261.5999999999985,
               "points": 1,
-              "total": 16,
+              "total": 15,
               "standing": 12,
               "pTop2": 0,
               "pFirst": 0
@@ -3479,8 +3479,8 @@
               "teamCode": "ReRC",
               "racePlace": 5,
               "avgSeconds": 9912.666666666666,
-              "points": 6,
-              "total": 139,
+              "points": 0,
+              "total": 133,
               "standing": 1,
               "pTop2": 1,
               "pFirst": 1
@@ -3490,9 +3490,9 @@
               "racePlace": 3,
               "avgSeconds": 9610.333333333341,
               "points": 10,
-              "total": 112,
+              "total": 107,
               "standing": 2,
-              "pTop2": 0.4918166666666667,
+              "pTop2": 0.48835,
               "pFirst": 0
             },
             {
@@ -3500,9 +3500,9 @@
               "racePlace": 7,
               "avgSeconds": 10154.333333333332,
               "points": 4,
-              "total": 109,
+              "total": 106,
               "standing": 3,
-              "pTop2": 0.4568166666666667,
+              "pTop2": 0.4595,
               "pFirst": 0
             },
             {
@@ -3512,7 +3512,7 @@
               "points": 5,
               "total": 102,
               "standing": 4,
-              "pTop2": 0.051366666666666665,
+              "pTop2": 0.05215,
               "pFirst": 0
             },
             {
@@ -3520,7 +3520,7 @@
               "racePlace": 10,
               "avgSeconds": 10403.666666666666,
               "points": 1,
-              "total": 70,
+              "total": 69,
               "standing": 5,
               "pTop2": 0,
               "pFirst": 0
@@ -3530,7 +3530,7 @@
               "racePlace": 4,
               "avgSeconds": 9762.333333333336,
               "points": 8,
-              "total": 60,
+              "total": 58,
               "standing": 6,
               "pTop2": 0,
               "pFirst": 0
@@ -3560,7 +3560,7 @@
               "racePlace": 13,
               "avgSeconds": 11016.666666666662,
               "points": 1,
-              "total": 34,
+              "total": 33,
               "standing": 9,
               "pTop2": 0,
               "pFirst": 0
@@ -3600,7 +3600,7 @@
               "racePlace": null,
               "avgSeconds": null,
               "points": 1,
-              "total": 17,
+              "total": 16,
               "standing": 13,
               "pTop2": 0,
               "pFirst": 0
@@ -3743,7 +3743,7 @@
               "racePlace": 1,
               "avgSeconds": 3259.200000000002,
               "points": 15,
-              "total": 154,
+              "total": 148,
               "standing": 1,
               "pTop2": 1,
               "pFirst": 1
@@ -3753,7 +3753,7 @@
               "racePlace": 2,
               "avgSeconds": 3432.9999999999973,
               "points": 12,
-              "total": 124,
+              "total": 119,
               "standing": 2,
               "pTop2": 1,
               "pFirst": 0
@@ -3763,7 +3763,7 @@
               "racePlace": 3,
               "avgSeconds": 3488.3999999999996,
               "points": 10,
-              "total": 119,
+              "total": 116,
               "standing": 3,
               "pTop2": 0,
               "pFirst": 0
@@ -3783,7 +3783,7 @@
               "racePlace": 5,
               "avgSeconds": 3644.3999999999974,
               "points": 6,
-              "total": 76,
+              "total": 75,
               "standing": 5,
               "pTop2": 0,
               "pFirst": 0
@@ -3793,7 +3793,7 @@
               "racePlace": 6,
               "avgSeconds": 3854.9999999999995,
               "points": 5,
-              "total": 65,
+              "total": 63,
               "standing": 6,
               "pTop2": 0,
               "pFirst": 0
@@ -3823,7 +3823,7 @@
               "racePlace": 8,
               "avgSeconds": 4084.7999999999997,
               "points": 3,
-              "total": 37,
+              "total": 36,
               "standing": 9,
               "pTop2": 0,
               "pFirst": 0
@@ -3863,7 +3863,7 @@
               "racePlace": 11,
               "avgSeconds": 5035.4000000000015,
               "points": 1,
-              "total": 18,
+              "total": 17,
               "standing": 13,
               "pTop2": 0,
               "pFirst": 0
@@ -4367,7 +4367,7 @@
           "races": {},
           "teamName": "New York Flyers",
           "place": 1,
-          "points": 147,
+          "points": 141,
           "counted": 141
         },
         {
@@ -4721,7 +4721,7 @@
           "races": {},
           "teamName": "Queens Distance Runners",
           "place": 7,
-          "points": 56,
+          "points": 55,
           "counted": 55
         },
         {
@@ -5717,8 +5717,8 @@
               "teamCode": "QDR",
               "racePlace": 10,
               "avgSeconds": 6389.200000000004,
-              "points": 1,
-              "total": 6,
+              "points": 0,
+              "total": 5,
               "standing": 8,
               "pTop2": 0.0006,
               "pFirst": 0
@@ -5863,7 +5863,7 @@
               "points": 8,
               "total": 28,
               "standing": 2,
-              "pTop2": 0.43205,
+              "pTop2": 0.4320833333333334,
               "pFirst": 0.040516666666666666
             },
             {
@@ -5873,7 +5873,7 @@
               "points": 12,
               "total": 27,
               "standing": 3,
-              "pTop2": 0.17963333333333334,
+              "pTop2": 0.17966666666666667,
               "pFirst": 0.012183333333333334
             },
             {
@@ -5901,9 +5901,9 @@
               "racePlace": 8,
               "avgSeconds": 2173.400000000001,
               "points": 3,
-              "total": 9,
-              "standing": 8,
-              "pTop2": 0.0007,
+              "total": 8,
+              "standing": 10,
+              "pTop2": 0.0006333333333333333,
               "pFirst": 0
             },
             {
@@ -6040,7 +6040,7 @@
               "points": 12,
               "total": 27,
               "standing": 4,
-              "pTop2": 0.2131,
+              "pTop2": 0.21315,
               "pFirst": 0.028383333333333337
             },
             {
@@ -6058,9 +6058,9 @@
               "racePlace": 10,
               "avgSeconds": 6582.400000000003,
               "points": 1,
-              "total": 10,
+              "total": 9,
               "standing": 10,
-              "pTop2": 0.0003,
+              "pTop2": 0.00025,
               "pFirst": 0
             },
             {
@@ -6241,7 +6241,7 @@
               "racePlace": 6,
               "avgSeconds": 3178.4000000000024,
               "points": 5,
-              "total": 15,
+              "total": 14,
               "standing": 11,
               "pTop2": 0.00035,
               "pFirst": 0
@@ -6398,8 +6398,8 @@
               "racePlace": 8,
               "avgSeconds": 2980.2999999999993,
               "points": 8,
-              "total": 23,
-              "standing": 8,
+              "total": 22,
+              "standing": 9,
               "pTop2": 0,
               "pFirst": 0
             },
@@ -6636,8 +6636,8 @@
               "racePlace": 4,
               "avgSeconds": 1959.0000000000005,
               "points": 8,
-              "total": 31,
-              "standing": 7,
+              "total": 30,
+              "standing": 8,
               "pTop2": 0,
               "pFirst": 0
             },
@@ -6769,7 +6769,7 @@
               "avgSeconds": 470,
               "points": 5,
               "total": 36,
-              "standing": 7,
+              "standing": 6,
               "pTop2": 0,
               "pFirst": 0
             },
@@ -6778,7 +6778,7 @@
               "racePlace": 5,
               "avgSeconds": 415.3999999999998,
               "points": 6,
-              "total": 37,
+              "total": 36,
               "standing": 6,
               "pTop2": 0,
               "pFirst": 0
@@ -6951,8 +6951,8 @@
               "racePlace": 6,
               "avgSeconds": 5075.600000000004,
               "points": 5,
-              "total": 42,
-              "standing": 6,
+              "total": 41,
+              "standing": 7,
               "pTop2": 0,
               "pFirst": 0
             },
@@ -7150,7 +7150,7 @@
               "avgSeconds": 7364.800000000005,
               "points": 4,
               "total": 46,
-              "standing": 7,
+              "standing": 6,
               "pTop2": 0,
               "pFirst": 0
             },
@@ -7159,7 +7159,7 @@
               "racePlace": 6,
               "avgSeconds": 7227.000000000004,
               "points": 5,
-              "total": 47,
+              "total": 46,
               "standing": 6,
               "pTop2": 0,
               "pFirst": 0
@@ -7266,11 +7266,11 @@
               "teamCode": "NYF",
               "racePlace": 5,
               "avgSeconds": 11820.666666666657,
-              "points": 6,
-              "total": 132,
+              "points": 0,
+              "total": 126,
               "standing": 1,
               "pTop2": 1,
-              "pFirst": 1
+              "pFirst": 0.98775
             },
             {
               "teamCode": "ManTC",
@@ -7280,7 +7280,7 @@
               "total": 115,
               "standing": 2,
               "pTop2": 1,
-              "pFirst": 0
+              "pFirst": 0.01225
             },
             {
               "teamCode": "UESRC",
@@ -7327,7 +7327,7 @@
               "racePlace": null,
               "avgSeconds": null,
               "points": 1,
-              "total": 48,
+              "total": 47,
               "standing": 7,
               "pTop2": 0,
               "pFirst": 0
@@ -7500,7 +7500,7 @@
               "racePlace": 1,
               "avgSeconds": 4119.999999999998,
               "points": 15,
-              "total": 147,
+              "total": 141,
               "standing": 1,
               "pTop2": 1,
               "pFirst": 1
@@ -7560,7 +7560,7 @@
               "racePlace": 4,
               "avgSeconds": 5327.799999999996,
               "points": 8,
-              "total": 56,
+              "total": 55,
               "standing": 7,
               "pTop2": 0,
               "pFirst": 0
